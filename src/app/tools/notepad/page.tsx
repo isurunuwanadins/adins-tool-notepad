@@ -651,7 +651,7 @@ export default function NotepadPage() {
   const marginPadding = marginPreset === 'narrow' ? '20px' : marginPreset === 'wide' ? '72px' : '44px';
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <input
         ref={fileInputRef}
         type="file"
